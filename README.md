@@ -26,6 +26,11 @@ I work with:
 ## 🚀 Featured Projects
 
 ### 🔹 AI & Robotics
+- **Spot Arm Teleoperation**  
+  ***Spot, Python, RealSense SDK, MediaPipe, Kalman Filter, Boston Dynamics SDK, Socket Networking***  
+  Real-time teleoperation system for the Boston Dynamics Spot Arm fusing depth (RealSense) and RGB data via a Kalman Filter. Features 6DoF hand-to-end-effector mapping, gesture-based gripper control, and a decoupled client-server architecture for trajectory recording and replay.  
+  → [`spot_ag`](https://github.com/UnDolorDeBarriga/spot_ag)
+  
 - **3D Reconstruction**  
   ***C++, ROS2, Open3D, RealSense SDK, Point Cloud Processing***  
   Depth-image processing pipeline that converts RealSense data into point clouds for robotic mapping, including distance filtering and multi-frame averaging.  
